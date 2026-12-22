@@ -1397,7 +1397,7 @@
     ds.textContent = JSON.stringify(data).replace(/</g, '\\u003c');
 
     download('index.html', '<!DOCTYPE html>\n' + clone.outerHTML, 'text/html;charset=utf-8');
-    toast('Файл index.html скачан — загрузите его на Netlify');
+    toast('Файл index.html скачан — загрузите его в GitHub (GitHub Pages)');
   }
 
   function exportJson() {
